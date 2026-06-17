@@ -7,7 +7,7 @@ const Hero = ({ scrollToSection }) => {
       <div className="absolute inset-0 z-0">
         {/* Use online image for now, replace with your local later */}
         <img 
-          src="/WhatsApp Image 2025-04-07 at 23.54.01_4e44a61b.jpg"
+          src="/image3.JPG"
           alt="Cover" 
   className="w-full h-full object-cover scale-105 hover:scale-110 transition-transform duration-700"
         />
