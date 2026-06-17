@@ -2,6 +2,7 @@
 import { FaCalendarAlt, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 import { personalInfo } from '../../data/portolioData';
 import SectionTitle from '../Common/sectionTitle';
+import image3 from '../../../image3.JPG';
 
 const About = () => {
   return (
@@ -12,7 +13,7 @@ const About = () => {
           <div className="relative">
             <div className="absolute -inset-4 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl blur-xl opacity-30"></div>
             <img 
-              src="/image2.JPG" 
+              src={image3} 
               alt="About" 
               className="relative rounded-2xl shadow-2xl w-full object-cover"
             />

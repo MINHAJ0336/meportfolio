@@ -1,13 +1,13 @@
 // import React from 'react';
 
-
+import image3 from '../../../image3.JPG';
 const Hero = ({ scrollToSection }) => {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         {/* Use online image for now, replace with your local later */}
         <img 
-          src="/image3.JPG"
+          src={image3}
           alt="Cover" 
   className="w-full h-full object-cover scale-105 hover:scale-110 transition-transform duration-700"
         />
