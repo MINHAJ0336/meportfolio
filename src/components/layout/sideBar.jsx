@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import profile from '../../../public/images/profile.jpg';
 import {
   FaGithub,
   FaLinkedin,
@@ -74,7 +75,7 @@ const SideBar = ({ activeSection, scrollToSection }) => {
               <div className="absolute  inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full animate-pulse"></div>
               <div className="relative w-full h-full  rounded-full bg-gradient-to-r from-blue-500 to-purple-600 p-1">
                 <img
-                  src="../../../profile.jpg"
+                  src={profile}
                   alt="Profile"
                   className="w-full h-full rounded-full object-cover"
                 />
