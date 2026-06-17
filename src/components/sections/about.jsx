@@ -12,7 +12,7 @@ const About = () => {
           <div className="relative">
             <div className="absolute -inset-4 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl blur-xl opacity-30"></div>
             <img 
-              src="/IMG_2900.JPG" 
+              src="/image2.JPG" 
               alt="About" 
               className="relative rounded-2xl shadow-2xl w-full object-cover"
             />
