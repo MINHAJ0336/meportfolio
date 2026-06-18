@@ -16,8 +16,8 @@ export const skillsData = {
   ],
   backend: [
     { name: 'PHP', level: 70, icon: FaPhp, color: 'text-indigo-500' },
-    { name: 'Laravel', level: 55, icon: FaLaravel, color: 'text-red-500' },
-    { name: 'jQuery', level: 50, icon: SiJquery, color: 'text-blue-600' },  // ✅ Fixed: Using SiJquery instead of TbBrandJquery
+    { name: 'Laravel', level: 40, icon: FaLaravel, color: 'text-red-500' },
+    { name: 'jQuery', level: 40, icon: SiJquery, color: 'text-blue-600' },  // ✅ Fixed: Using SiJquery instead of TbBrandJquery
     { name: 'Git/GitHub', level: 75, icon: FaGitAlt, color: 'text-orange-600' },
   ]
 };
@@ -29,6 +29,13 @@ export const projectsData = [
     image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=350&fit=crop', 
     link: 'https://minhaj0336.github.io/Task/', 
     tags: ['Modern', 'Responsive'] 
+  },
+  { 
+    title: 'Marksheet', 
+    category: 'JavaScript', 
+    image: 'https://marksheet.io/images/marksheet-banner.png', 
+    link: 'https://marksheet-sigma.vercel.app/', 
+    tags: ['Percentage', 'Grades'] 
   },
   { 
     title: 'Ramadan Timing', 
@@ -52,11 +59,11 @@ export const projectsData = [
     tags: ['Real-time', 'Animation'] 
   },
   { 
-    title: 'Cambridge Hospital', 
-    category: 'Full Website', 
-    image: 'https://images.pexels.com/photos/4021779/pexels-photo-4021779.jpeg?w=600&h=350&fit=crop', 
-    link: 'https://hospital-puce-sigma.vercel.app/', 
-    tags: ['Healthcare', 'Complete'] 
+    title: 'Currency Charts App', 
+    category: 'React_Charts_App', 
+    image: 'https://www.forexgdp.com/wp-content/uploads/2024/09/From-Charts-to-Cash.jpg', 
+    link: 'https://currencycharts.netlify.app/', 
+    tags: ['Real-time', 'Data Visualization'] 
   },
   { 
     title: 'MK Jewellery', 
@@ -64,6 +71,27 @@ export const projectsData = [
     image: 'https://images.pexels.com/photos/1927259/pexels-photo-1927259.jpeg?w=600&h=350&fit=crop', 
     link: 'https://jewellery-mauve.vercel.app/', 
     tags: ['Jewelry', 'Elegant'] 
+  },
+  { 
+    title: 'COSY AIR CONDITIONERS', 
+    category: 'Full Website', 
+    image: 'https://adgully.com/img/800/202102/ac-refri-main-image.jpg', 
+    link: 'https://web1-smoky.vercel.app/', 
+    tags: ['Samsung', 'Dawlance','LG'] 
+  },
+  { 
+    title: 'Cambridge Hospital', 
+    category: 'Full Website', 
+    image: 'https://images.pexels.com/photos/4021779/pexels-photo-4021779.jpeg?w=600&h=350&fit=crop', 
+    link: 'https://hospital-puce-sigma.vercel.app/', 
+    tags: ['Healthcare', 'Complete'] 
+  },
+   { 
+    title: 'Food Website', 
+    category: 'Full Website', 
+    image: 'https://res-console.cloudinary.com/dmdbdq0jg/thumbnails/v1/image/upload/v1781778681/Q2hhdEdQVF9JbWFnZV9NYXlfMjFfMjAyNl8xMF8xMF8zNl9QTV9ydm1ueXg=/drilldown', 
+    link: 'https://minhajfoodwebsite.netlify.app/', 
+    tags: ['Food', 'Ordering'] 
   },
 ];
 
