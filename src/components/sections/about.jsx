@@ -2,7 +2,7 @@
 import { FaCalendarAlt, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 import { personalInfo } from '../../data/portolioData';
 import SectionTitle from '../Common/sectionTitle';
-import image3 from '../../../public/images/image3.jpg';
+import image3 from '../../../public/images/image2.jpeg';
 
 const About = () => {
   return (

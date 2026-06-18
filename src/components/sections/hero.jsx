@@ -1,6 +1,6 @@
 // import React from 'react';
 
-import image3 from '../../../public/images/image3.jpg';
+import image3 from '../../../public/images/image3.png';
 const Hero = ({ scrollToSection }) => {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
